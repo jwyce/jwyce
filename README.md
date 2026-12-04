@@ -21,7 +21,7 @@ React + Typescript nerd, lover of simple things that solve complex things.
 [<img align="left" alt="react" height="26px" width="26px" src="https://raw.githubusercontent.com/BeardedBear/bearded-icons/refs/heads/master/src/shared/icons/reactts.svg" />][react]
 [<img align="left" alt="svelte" height="26px" width="26px" src="https://raw.githubusercontent.com/BeardedBear/bearded-icons/refs/heads/master/src/shared/icons/svelte.svg" />][svelte]
 [<img align="left" alt="gql" height="26px" width="26px" src="https://raw.githubusercontent.com/BeardedBear/bearded-icons/refs/heads/master/src/shared/icons/graphql.svg" />][graphql]
-[<img align="left" alt="react native" height="26px" width="26px" src="https://raw.githubusercontent.com/Shopify/react-native-skia/refs/heads/main/apps/docs/static/img/logo.png" />][reactnative]
+[<img align="left" alt="react native" height="26px" width="26px" src="https://github.com/wcandillon/react-native-skia/blob/main/apps/docs/public/img/logo.png?raw=true" />][reactnative]
 [<img align="left" alt="tailwind" height="26px" width="26px" src="https://raw.githubusercontent.com/BeardedBear/bearded-icons/refs/heads/master/src/shared/icons/tailwind.svg" />][tailwind]
 [<img align="left" alt="trpc" height="26px" width="26px" src="https://trpc.io/img/logo.svg" />][trpc]
 [<img align="left" alt="vite" height="26px" width="26px" src="https://raw.githubusercontent.com/BeardedBear/bearded-icons/refs/heads/master/src/shared/icons/vite.svg" />][vite]
